@@ -1,4 +1,4 @@
-Welcome to the scas wiki!
+接口说明文档
 # API
 ## 1 registger
 ### 1.1 发送短信验证码
@@ -12,3 +12,11 @@ Welcome to the scas wiki!
 :-----|:------:|-----:
 phone | string | 注册手机号码 
 
+> 请求相应
+
+返回字段|字段类型|说明                              
+:-----   |:------|:-----------------------------   
+code   |int    |返回结果状态。0：正常；1：错误。  
+desc   | string | 错误描述
+
+ 
